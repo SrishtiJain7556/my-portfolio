@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Srishti-Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400&family=DM+Serif+Display:ital@0;1&family=DM+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- GRAIN OVERLAY -->
+  <div class="grain"></div>
+
+  <!-- FLOATING ORBS -->
+  <div class="orbs">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+  </div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <span class="logo">srishti_.</span>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="badge"><span class="dot"></span> Available for Internships</div>
+    <h1>Hey, I'm<br/><span class="gradient-text">Srishti</span></h1>
+    <div class="typewriter"><span class="prompt">&gt; </span><span id="typed"></span><span class="cursor"></span></div>
+    <p class="hero-sub">B.Tech (AI/ML) student building things that actually work. Google Cloud certified. GDG Campus member. Occasionally bakes cakes. 🍰</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary">View Work →</a>
+      <a href="#contact" class="btn-outline">Say Hello</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Projects</span></div>
+      <div class="stat"><span class="stat-num">5+</span><span class="stat-label">Cloud Badges</span></div>
+      <div class="stat"><span class="stat-num">4th</span><span class="stat-label">Semester</span></div>
+      <div class="stat"><span class="stat-num">GDG</span><span class="stat-label">Member</span></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-tag teal">02 / SKILLS</div>
+    <h2>What I work with</h2>
+    <div class="skills-grid">
+      <div class="card"><h4>Languages</h4><div class="tags"><span>Java</span><span>Python</span><span>JavaScript</span><span>SQL</span><span>C</span></div></div>
+      <div class="card"><h4>Frontend</h4><div class="tags"><span>HTML</span><span>CSS</span><span>React</span><span>Chart.js</span></div></div>
+      <div class="card"><h4>Backend & DB</h4><div class="tags"><span>Node.js</span><span>Express</span><span>Flask</span><span>MySQL</span></div></div>
+      <div class="card"><h4>Cloud & Tools</h4><div class="tags"><span>Google Cloud</span><span>Git</span><span>GitHub</span><span>VS Code</span></div></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-tag pink">03 / PROJECTS</div>
+    <h2>Things I've Built</h2>
+    <div class="projects-grid" id="projects-grid">
+      <p class="loading">Loading projects...</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact-section">
+    <div class="section-tag blue">04 / CONTACT</div>
+    <h2>Let's build something <em>together</em></h2>
+    <p class="contact-sub">Open for internships, collabs & interesting ideas. Drop a message — I reply fast.</p>
+    <div class="contact-links">
+      <a href="mailto:srishti@email.com" class="contact-btn teal-btn">📧 Email</a>
+      <a href="#" class="contact-btn blue-btn">💼 LinkedIn</a>
+      <a href="#" class="contact-btn pink-btn">🐙 GitHub</a>
+    </div>
+  </section>
+
+  <footer>MADE WITH ☕ & CURIOSITY — SRISHTI © 2026</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
